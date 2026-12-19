@@ -5,3 +5,5 @@ Disallow: /garmin?
 Disallow: /studio$
 Disallow: /studio/
 Disallow: /studio?
+
+Sitemap: https://jesusfc.com/sitemap.xml
