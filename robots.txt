@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /garmin$
+Disallow: /garmin/
+Disallow: /garmin?
+Disallow: /studio$
+Disallow: /studio/
+Disallow: /studio?
